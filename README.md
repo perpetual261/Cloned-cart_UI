@@ -1,8 +1,17 @@
-# untitled
+# Cloned Cart UI
 
-A new Flutter project.
+A clean and responsive Flutter cart screen inspired by a Figma design.
+I built this project to practice pixel-perfect implementation and to improve my responsive layout skills in Flutter.
 
 ## Getting Started
+##Tools used
+-Flutter
+-Dart
+
+##Features
+-Pixel-perfect UI replication
+-Fully responsive layout.
+
 
 This project is a starting point for a Flutter application.
 
